@@ -1,0 +1,110 @@
+# ============================================
+# .gitignore para Projeto Spring Boot + Maven
+# Padrão de nível Sênior - Clean Repository
+# ============================================
+
+# -----------------------------------------------
+# Maven - Artefatos de Build e Compilação
+# -----------------------------------------------
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Arquivos compilados avulsos
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# -----------------------------------------------
+# Spring Boot
+# -----------------------------------------------
+*.pid
+*.pid.lock
+spring-shell.log
+
+# -----------------------------------------------
+# IDEs - IntelliJ IDEA
+# -----------------------------------------------
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# -----------------------------------------------
+# IDEs - VS Code
+# -----------------------------------------------
+.vscode/
+.classpath
+.project
+.settings/
+*.launch
+*.prefs
+
+# -----------------------------------------------
+# IDEs - Eclipse / STS
+# -----------------------------------------------
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+
+# -----------------------------------------------
+# Sistema Operacional
+# -----------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# -----------------------------------------------
+# Logs e Temporários
+# -----------------------------------------------
+*.log
+*.log.*
+logs/
+log/
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# -----------------------------------------------
+# Credenciais e Configurações Sensíveis
+# -----------------------------------------------
+# Nunca versione arquivos com segredos reais!
+*.env
+.env*
+application-prod.yml
+application-production.yml
+application-staging.yml
+secrets.yml
+
+# -----------------------------------------------
+# Pacotes e Dependências
+# -----------------------------------------------
+# Node (caso haja frontend no futuro)
+node_modules/
+npm-debug.log*
+
+# -----------------------------------------------
+# Cobertura de Testes e Relatórios
+# -----------------------------------------------
+/test-output/
+/surefire-reports/
